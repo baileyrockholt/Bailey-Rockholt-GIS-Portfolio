@@ -62,3 +62,7 @@ Added December 11, 2026 as the lead featured project with a dedicated methods pa
 Public ArcGIS metadata identifies StoryMap 7654134067024a87a8aab2241d75fb26 as What the Land Grows, owner baileyrockholt, access public. All 15 web-map item resources also returned public access and the same owner. Item checks establish sharing status; they do not validate every layer or numerical result. The case study reflects the current published story rather than earlier proposed outlines. Submission was confirmed in the chat Review StoryMap Access and Authorship. No award or finalist status is claimed.
 
 The cover image comes from the StoryMap resource Photo_Mekong_Copernicus_ESA_2023.jpg. Visible credit and the original CC BY-SA 3.0 IGO license link accompany the image.
+
+## Conservation and field experience
+
+Added the documented Santa Ana sucker research support, Fisheries Resource Volunteer Corps service, California bighorn sheep monitoring, and CSU Sacramento aquaponics experience from Bailey's supplied CV and résumé variants. March 2026 and June 2025 are dates stated in the source CV, not inferred continuous service periods. No private field coordinates or research/client photos were published. The alpine-pond description now distinguishes sampling-location/elevation cartography from proposed hydrology, persistence, and solar-exposure analyses, consistent with the GIS Portfolio Project chat.
