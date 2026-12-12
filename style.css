@@ -597,3 +597,12 @@ th { background:var(--sage); }
 pre { padding:18px; background:var(--sand); overflow-x:auto; }
 .record-list p { font-size:.88rem; margin:8px 0 0; }
 @media(max-width:700px) { .programming-feature { display:block; } .programming-feature .button { margin-top:16px; } }
+
+/* Published StoryMap feature */
+.storymap-feature { border-color: var(--forest); }
+.storymap-cover { margin:0; background:var(--sage); display:flex; flex-direction:column; justify-content:center; min-width:0; }
+.storymap-cover img { width:100%; height:auto; }
+.storymap-cover figcaption { padding:14px 20px; font-size:.72rem; line-height:1.6; color:var(--forest); }
+.storymap-byline { font-size:.85rem; font-weight:600; }
+.storymap-banner img { width:100%; max-height:620px; object-fit:contain; }
+.storymap-feature .actions { gap:10px; }

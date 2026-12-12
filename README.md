@@ -52,3 +52,11 @@ The ArcGIS embedded wildfire map now renders in the local browser with map attri
 ## Preview review
 
 A complete offline preview ZIP accompanies this revision. Extract it and open index.html. Maps require internet access; the rest of the site and résumé work locally. Do not merge or deploy until Bailey has reviewed the preview.
+
+## What the Land Grows StoryMap
+
+Added December 11, 2026 as the lead featured project with a dedicated methods page, direct public StoryMap link, and verified world-overview map link. The existing mountain photograph remains the homepage hero.
+
+Public ArcGIS metadata identifies StoryMap 7654134067024a87a8aab2241d75fb26 as What the Land Grows, owner baileyrockholt, access public. All 15 web-map item resources also returned public access and the same owner. Item checks establish sharing status; they do not validate every layer or numerical result. The case study reflects the current published story rather than earlier proposed outlines. Submission was confirmed in the chat Review StoryMap Access and Authorship. No award or finalist status is claimed.
+
+The cover image comes from the StoryMap resource Photo_Mekong_Copernicus_ESA_2023.jpg. Visible credit and the original CC BY-SA 3.0 IGO license link accompany the image.
