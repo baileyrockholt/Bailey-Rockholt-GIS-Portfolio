@@ -20,7 +20,7 @@ Run node check-site.cjs and node --check site.js. Serve this directory using a s
 
 Edit the HTML pages directly. Keep source image names or update their references. Retain documentation limitations until the source data, citations, and analysis details are supplied. Do not infer causal findings, completed research, or publication status from map exports.
 
-The consolidated environmental GIS résumé is in assets/Bailey_Rockholt_Environmental_GIS_Resume.pdf. Confirmed dates: State Parks August 2026–Present; B.S. December 2022; CMS ended August 2026; USDA remains active. It omits private phone/address information for public portfolio use. The original résumé variants are not committed.
+The consolidated environmental GIS résumé is in assets/Bailey_Rockholt_Environmental_GIS_Resume.pdf. Confirmed dates: State Parks August 2026–Present; B.S. December 2022; CMS ended August 2026; USDA remains active. This earlier generated version was replaced on December 11 with Bailey’s newly supplied two-page résumé. The supplied version includes city, phone, email, and professional links. Other original résumé variants are not committed.
 
 Supplied R and Python scripts are retained in code/ with setup instructions, interpretation limits, and a generated Python example. The R script is a recovered workflow, reviewed but not rerun because its raw CSV and the R runtime were unavailable. The Python tool is a separately labeled exploratory prototype, not an official agency product or validated agronomic model. See crop-suitability.html.
 
@@ -69,3 +69,6 @@ Added the documented Santa Ana sucker research support, Fisheries Resource Volun
 
 ### GIS volunteering — December 11, 2026
 Added a separate GIS volunteering section based on direct project correspondence: Felidae Conservation Fund (maps delivered and acknowledged), Sutter Buttes Regional Land Trust (project setup), Tahoe Rim Trail Association (initial layer review), SYRCL (water-temperature visualization scoping), and Tahoe-Pyramid Trail (structure-inventory onboarding). Status reflects the available correspondence; planned work is not presented as completed. Felidae camera maps and locations are explicitly private. No partner attachments, credentials, parcel records, or monitoring coordinates are included.
+
+### Résumé attachment and editorial review — December 11, 2026
+The résumé download now serves the exact newly supplied PDF (unchanged). Its B.S. January 2023 and CMS June 2026 dates differ from Bailey’s earlier direct confirmation of December 2022 and August 2026; these are flagged in the review rather than silently reconciled. The homepage retains the directly confirmed B.S. date. Removed the speculative future-interests list, unfinished Kings County project teaser, proposed alpine analyses, repeated interests, and vague experience placeholder. Updated State Parks title and internship wording from the supplied résumé, preserving the distinction between orientation/planned research and completed output.
