@@ -55,6 +55,8 @@ A complete offline preview ZIP accompanies this revision. Extract it and open in
 
 ## What the Land Grows StoryMap
 
+Bailey confirmed on December 11, 2026 that the Cuesta College GIS certificate has been earned. The homepage and consolidated résumé now show it as earned rather than expected; no exact award date is inferred.
+
 Added December 11, 2026 as the lead featured project with a dedicated methods page, direct public StoryMap link, and verified world-overview map link. The existing mountain photograph remains the homepage hero.
 
 Public ArcGIS metadata identifies StoryMap 7654134067024a87a8aab2241d75fb26 as What the Land Grows, owner baileyrockholt, access public. All 15 web-map item resources also returned public access and the same owner. Item checks establish sharing status; they do not validate every layer or numerical result. The case study reflects the current published story rather than earlier proposed outlines. Submission was confirmed in the chat Review StoryMap Access and Authorship. No award or finalist status is claimed.
