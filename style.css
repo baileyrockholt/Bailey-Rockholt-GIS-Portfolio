@@ -616,3 +616,5 @@ pre { padding:18px; background:var(--sand); overflow-x:auto; }
 .field-grid h3 { font-size:1.35rem; margin-bottom:10px; }
 .field-grid article>p:nth-of-type(2) { font-size:.9rem; }
 @media(max-width:700px) { .field-grid { grid-template-columns:1fr; gap:22px; } }
+
+.volunteer-note { font-size:.85rem; color:var(--muted); }

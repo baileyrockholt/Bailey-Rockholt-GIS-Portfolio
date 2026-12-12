@@ -66,3 +66,6 @@ The cover image comes from the StoryMap resource Photo_Mekong_Copernicus_ESA_202
 ## Conservation and field experience
 
 Added the documented Santa Ana sucker research support, Fisheries Resource Volunteer Corps service, California bighorn sheep monitoring, and CSU Sacramento aquaponics experience from Bailey's supplied CV and résumé variants. March 2026 and June 2025 are dates stated in the source CV, not inferred continuous service periods. No private field coordinates or research/client photos were published. The alpine-pond description now distinguishes sampling-location/elevation cartography from proposed hydrology, persistence, and solar-exposure analyses, consistent with the GIS Portfolio Project chat.
+
+### GIS volunteering — December 11, 2026
+Added a separate GIS volunteering section based on direct project correspondence: Felidae Conservation Fund (maps delivered and acknowledged), Sutter Buttes Regional Land Trust (project setup), Tahoe Rim Trail Association (initial layer review), SYRCL (water-temperature visualization scoping), and Tahoe-Pyramid Trail (structure-inventory onboarding). Status reflects the available correspondence; planned work is not presented as completed. Felidae camera maps and locations are explicitly private. No partner attachments, credentials, parcel records, or monitoring coordinates are included.
