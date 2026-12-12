@@ -72,3 +72,9 @@ Added a separate GIS volunteering section based on direct project correspondence
 
 ### Résumé attachment and editorial review — December 11, 2026
 The résumé download now serves the exact newly supplied PDF (unchanged). Its B.S. January 2023 and CMS June 2026 dates differ from Bailey’s earlier direct confirmation of December 2022 and August 2026; these are flagged in the review rather than silently reconciled. The homepage retains the directly confirmed B.S. date. Removed the speculative future-interests list, unfinished Kings County project teaser, proposed alpine analyses, repeated interests, and vague experience placeholder. Updated State Parks title and internship wording from the supplied résumé, preserving the distinction between orientation/planned research and completed output.
+
+## Portfolio strengthening — December 11, 2026
+Added Hawaii coffee suitability as a finished coursework case study using the existing project map and Maxent report/results. Layout provenance and random-split/iteration-limit caveats are explicit. Removed the repeated introduction, elevated outcome-focused project summaries, made the Python prototype secondary, and collapsed supplementary fieldwork under an accessible native disclosure. Alpine maps remain unshared pending review of public-release suitability. No private partner data was added.
+
+### Hands-on tools
+Added a browser implementation of the supplied Python crop scoring logic, using its exact county/crop constants. Inputs are editable; results explain the lowest factor and export to CSV. Scores are labeled as points, not probabilities or advice. Added an expandable recreation-map embed with its existing direct-link fallback. Partner cartography descriptions now foreground delivered work.
