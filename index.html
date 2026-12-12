@@ -1,309 +1,243 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bailey Rockholt | Environmental GIS Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Environmental GIS portfolio of Bailey Rockholt: wildfire analysis, land cover, botanical mapping, research support, and spatial data analysis.">
+<meta name="theme-color" content="#1f3a2d">
+<title>Environmental GIS & Spatial Data Analysis | Bailey Rockholt</title>
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer>
+</script>
 </head>
-
 <body>
-<header class="hero">
-  <nav>
-    <div class="logo">Bailey Rockholt</div>
-    <div class="nav-links">
-      <a href="#projects">Projects</a>
-      <a href="#research">Research</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </nav>
-
-  <section class="hero-content">
-    <p class="eyebrow">Environmental GIS • Web Mapping • Wildfire • Habitat • Outdoor Systems</p>
-    <h1>Bailey Rockholt</h1>
-    <h2>Environmental GIS & Outdoor Spatial Analysis</h2>
-    <p class="intro">
-      I build GIS projects focused on wildfire, habitat, land cover, recreation, terrain,
-      and environmental decision-making using ArcGIS Pro, ArcGIS Online, Experience Builder,
-      and R.
-    </p>
-
-    <div class="hero-buttons">
-      <a class="button primary" href="#projects">View Projects</a>
-      <a class="button secondary" href="#research">Research Work</a>
-    </div>
-  </section>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<nav aria-label="Main navigation">
+<a class="brand" href="index.html">Bailey Rockholt<span>Environmental GIS</span>
+</a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
+<div id="navigation" class="nav-links">
+<a href="index.html">Home</a>
+<a href="index.html#projects">Projects</a>
+<a href="index.html#research">Research & Current Work</a>
+<a href="index.html#about">About</a>
+<a href="index.html#skills">Skills</a>
+<a href="index.html#resume">Résumé</a>
+<a href="index.html#contact">Contact</a>
+</div>
+</nav>
 </header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+<div class="hero-content">
+<p class="eyebrow">Environmental GIS & Spatial Data Analysis</p>
+<h1 id="hero-title">Bailey<br>Rockholt</h1>
+<p class="hero-intro">Spatial analysis, environmental mapping,<br>and cartography for research and decision-making.</p>
+<div class="actions">
+<a class="button light" href="#projects">Explore my work <span aria-hidden="true">↗</span>
+</a>
+<a class="button outline" href="assets/Bailey_Rockholt_Environmental_GIS_Resume.pdf" download>Download résumé <span aria-hidden="true">↗</span>
+</a>
+</div>
+</div>
+<p class="hero-caption">Wildfire · Habitat · Terrain · Water resources</p>
+</section>
+<section class="section introduction"><p class="eyebrow">Environmental GIS portfolio</p><h2>From environmental data<br>to useful maps.</h2><p>I deliver cartography for wildlife monitoring, map sampling sites for environmental research, and use R and Python to investigate landscape patterns. Explore finished work below, or <a href="#gis-volunteering">see my conservation collaborations</a>.</p></section>
+<section id="projects" class="section">
+<div class="section-heading">
+<div>
+<p class="eyebrow">Selected work</p>
+<h2>Project case studies</h2>
+</div>
+<p>Original maps, analytical outputs,<br>and the workflows behind them.</p>
+</div>
+<div class="projects">
+<article class="project-card storymap-feature" aria-labelledby="storymap-feature-title">
+<figure class="storymap-cover"><a href="what-the-land-grows.html"><img src="https://www.arcgis.com/sharing/rest/content/items/7654134067024a87a8aab2241d75fb26/resources/Photo_Mekong_Copernicus_ESA_2023.jpg" alt="Sentinel-2 view of rice fields and irrigation channels in the Mekong Delta" loading="lazy" width="1920" height="1080"></a><figcaption>Contains modified Copernicus Sentinel data (2023), processed by ESA · <a href="https://creativecommons.org/licenses/by-sa/3.0/igo/">CC BY-SA 3.0 IGO</a>. Image used in the original StoryMap; not personal field photography.</figcaption></figure>
+<div class="project-copy"><p class="eyebrow">Featured StoryMap · 2026 competition entry</p><h3 id="storymap-feature-title"><a href="what-the-land-grows.html">What the Land Grows</a></h3><p>A geographic field journal connecting food-growing landscapes, archaeology, geology, soils, and measured crop composition. Published maps and comparative analysis distinguish what the data show from what they cannot establish.</p><p class="storymap-byline">By Bailey Rockholt</p><div class="actions"><a class="button" href="https://storymaps.arcgis.com/stories/7654134067024a87a8aab2241d75fb26" target="_blank" rel="noopener">Open StoryMap ↗</a><a class="button" href="what-the-land-grows.html">View methods &amp; project details</a></div></div>
+</article>
+<article class="project-card"><a class="project-image" href="hawaii-coffee.html"><img src="assets/hawaii-coffee.jpg" alt="Two modeled Hawaii Island coffee suitability maps with high scores along Kona and Kau" loading="lazy"></a><div class="project-copy"><p class="eyebrow">Environmental modeling · Maxent · Coursework</p><h3><a href="hawaii-coffee.html">Hawaii Island Coffee Suitability</a></h3><p>Compared eight model settings to map environmental similarity to known coffee locations. High-scoring areas concentrate along Kona and Kau; similar validation scores can hide different spatial predictions.</p><a class="button" href="hawaii-coffee.html">Explore the model and its limits</a></div></article>
+<article class="project-card">
+<a class="project-image" href="california-wildfire.html">
+<img src="wildfire_year_chart.png" alt="Annual wildfire frequency chart created in R" loading="lazy">
+</a>
+<div class="project-copy">
+<p class="eyebrow">01 / R · ArcGIS Online · 2013–2019</p>
+<h3>
+<a href="california-wildfire.html">California Wildfire Spatial Analysis</a>
+</h3>
+<p>Riverside leads the displayed counties in fire frequency, while Lake County leads in acres burned. R summaries and web mapping show why these measures tell different stories.</p>
+<a class="button " href="california-wildfire.html">Explore case study <span aria-hidden="true">↗</span>
+</a>
+</div>
+</article>
+<article class="project-card">
+<a class="project-image" href="lake-tahoe.html">
+<img src="tahoe-final-map.png" alt="Lake Tahoe region map with terrain, water features and wildfire perimeter overlays" loading="lazy">
+</a>
+<div class="project-copy">
+<p class="eyebrow">02 / ArcGIS Pro · Raster & vector GIS</p>
+<h3>
+<a href="lake-tahoe.html">Lake Tahoe Wildfire & Land Cover Analysis</a>
+</h3>
+<p>Combined wildfire perimeters, land cover, terrain, and water features in an ArcGIS Pro layout for interpreting the Tahoe landscape.</p>
+<a class="button " href="lake-tahoe.html">Explore case study <span aria-hidden="true">↗</span>
+</a>
+</div>
+</article>
+<article class="project-card">
+<a class="project-image" href="clarkia-habitat.html">
+<img src="clarkia-final-map.png" alt="California Clarkia study locations labeled with precipitation, elevation and temperature" loading="lazy">
+</a>
+<div class="project-copy">
+<p class="eyebrow">03 / ArcGIS Online · Botanical research</p>
+<h3>
+<a href="clarkia-habitat.html">Clarkia Flower Habitat & Climate Mapping</a>
+</h3>
+<p>Mapped study sites with precipitation, elevation, and temperature to give botanical researchers a geographic view of their sampling conditions.</p>
+<a class="button " href="clarkia-habitat.html">Explore case study <span aria-hidden="true">↗</span>
+</a>
+</div>
+</article>
+</div>
+<aside class="web-map">
+<div>
+<p class="eyebrow">Explore online</p>
+<h3>California Recreation and Conservation Explorer</h3>
+<p>A public web map of recreation, protected lands, wildfire, and environmental vulnerability. Explore the available layers in ArcGIS Online.</p>
+</div>
+<a class="button " href="https://cuesta.maps.arcgis.com/apps/mapviewer/index.html?webmap=8f87df10fd2b419f9c45ee53890ff7ae">Open interactive map <span aria-hidden="true">↗</span>
+</a>
+</aside><details class="explorer-demo"><summary>Explore the recreation map here</summary><p>Browse available layers below, or open the full ArcGIS map above.</p><iframe class="map-embed" title="California Recreation and Conservation Explorer interactive map" src="https://www.arcgis.com/apps/Embed/index.html?webmap=8f87df10fd2b419f9c45ee53890ff7ae&amp;zoom=true&amp;scale=true&amp;search=true&amp;legend=true&amp;details=true" loading="lazy" allowfullscreen></iframe></details></section>
+<section id="research" class="research-band">
+<div class="section">
+<p class="eyebrow">Research & current work</p>
+<h2>Supporting environmental<br>research with GIS.</h2>
+<div class="research-grid">
+<article>
+<p class="status">Research support · Ongoing</p>
+<h3>Colorado Alpine Pond Research Mapping</h3>
+<p>Prepared sampling-location and elevation maps in ArcGIS Pro with labels and inset maps to distinguish closely spaced alpine pond sites. Developed multiple layout options for thesis research support. Additional terrain work uses USGS elevation data.</p>
 
-<main>
+</article>
 
-  <section class="section about">
-    <p class="eyebrow">About</p>
-    <h2>GIS work built around landscapes, people, and environmental systems.</h2>
-    <p>
-      My GIS portfolio focuses on environmental mapping, wildfire analysis, habitat interpretation,
-      outdoor recreation, land cover, terrain, and public-facing web GIS. I am especially interested
-      in work that connects spatial data with real-world environmental and planning decisions.
-    </p>
-  </section>
+<article>
+<p class="status">Internship · Orientation completed October 2026</p>
+<h3>USDA Geospatial AI</h3>
+<p>Selected for the USDA National Agricultural Statistics Service Semester of Service. Planned research uses imagery, land-use layers, and object detection to explore potential livestock activity areas for agricultural survey design.</p>
+</article>
+</div>
+<p class="secondary-project">Try it yourself: <a href="crop-suitability.html#demo-title">California Crop Suitability Tool</a> — adjust environmental inputs, inspect ranked results, and download a CSV. Built from the Python prototype.</p>
 
-  <section id="projects" class="section">
-    <div class="section-heading">
-      <p class="eyebrow">Featured GIS Work</p>
-      <h2>Projects</h2>
-    </div>
+</div>
+</section>
+<section id="about" class="section about-grid">
+<div>
+<p class="eyebrow">About</p>
+<h2>An interdisciplinary<br>environmental perspective.</h2>
+<p>I use GIS for environmental research, conservation mapping, and public-agency project monitoring. My background in nutrition and food science, business, and field research informs how I work with environmental data.</p>
 
-    <div class="project-grid">
+</div>
+<div>
+<h3>Experience</h3>
+<ul class="record-list">
+<li>
+<strong>California State Parks</strong>
+<span>Park and Recreation Specialist, Grants &amp; Loans · August 2026–Present</span><p>Coastal erosion project mapping, grant monitoring, and coordination of agreements, funding, and reporting.</p>
+</li>
+<li>
+<strong>USDA National Agricultural Statistics Service</strong>
+<span>Geospatial AI internship · Selected; orientation October 2026</span><p>Planned imagery and object-detection research for agricultural survey design.</p>
+</li>
 
-      <article class="project-card">
-        <img src="clarkia-final-map.png" alt="Clarkia habitat climate map" />
-
-        <div class="project-body">
-          <p class="tag">ArcGIS Online • Habitat Mapping</p>
-
-          <h3>Clarkia Flower Habitat & Climate Mapping</h3>
-
-          <p>
-            Mapped Clarkia population sites and compared precipitation, elevation, and temperature
-            variables to visualize plant-environment relationships across California.
-          </p>
-
-          <h4>What I did</h4>
-          <ul>
-            <li>Built an ArcGIS Online map using environmental point data.</li>
-            <li>Used symbology and labels to communicate climate differences.</li>
-            <li>Explored how climate and elevation relate to plant distribution.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <img src="tahoe-final-map.png" alt="Lake Tahoe wildfire and land cover map" />
-
-        <div class="project-body">
-          <p class="tag">ArcGIS Pro • Raster & Vector GIS</p>
-
-          <h3>Lake Tahoe Wildfire & Land Cover Analysis</h3>
-
-          <p>
-            Combined wildfire perimeters, NLCD land cover, elevation, roads, and water features
-            to visualize how wildfire relates to vegetation, terrain, and human infrastructure.
-          </p>
-
-          <h4>What I did</h4>
-          <ul>
-            <li>Prepared raster and vector datasets in ArcGIS Pro.</li>
-            <li>Organized wildfire, land cover, road, water, and elevation layers.</li>
-            <li>Created a final map layout with cartographic elements.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <div class="placeholder-image">
-          Interactive Web GIS
-        </div>
-
-        <div class="project-body">
-          <p class="tag">ArcGIS Online • Interactive Web GIS</p>
-
-          <h3>Land, Fire & Recreation Web Map</h3>
-
-          <p>
-            Built an interactive web GIS project exploring outdoor recreation, environmental
-            features, wildfire patterns, terrain, and conservation-related landscape relationships.
-          </p>
-
-          <h4>What I did</h4>
-          <ul>
-            <li>Designed an interactive ArcGIS Online web map.</li>
-            <li>Organized environmental and recreation-focused spatial layers.</li>
-            <li>Created a public-facing GIS product for exploration and communication.</li>
-          </ul>
-
-          <a
-            class="button primary"
-            href="https://cuesta.maps.arcgis.com/apps/mapviewer/index.html?webmap=8f87df10fd2b419f9c45ee53890ff7ae"
-            target="_blank"
-          >
-            Open Interactive Map
-          </a>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <img src="wildfire_year_chart.png" alt="R wildfire analysis chart" />
-
-        <div class="project-body">
-          <p class="tag">R • ArcGIS Online • Wildfire Analysis</p>
-
-          <h3>California Wildfire Spatial Analysis</h3>
-
-          <p>
-            Processed wildfire incident data in R, summarized patterns by county and time period,
-            and used GIS to visualize wildfire frequency, burn severity, and spatial trends.
-          </p>
-
-          <h4>What I did</h4>
-          <ul>
-            <li>Cleaned and summarized wildfire data using R.</li>
-            <li>Created wildfire charts and county-level summaries.</li>
-            <li>Connected statistical results to GIS visualization.</li>
-          </ul>
-
-          <a class="button primary" href="https://arcg.is/1vK0ru3" target="_blank">
-            Open Interactive Map
-          </a>
-        </div>
-      </article>
-
-    </div>
-
-    <article class="wide-project">
-      <div>
-        <p class="tag">Project Workflow</p>
-        <h3>GIS process, not just final maps.</h3>
-
-        <p>
-          I include workflow screenshots because I want employers to see the actual GIS process behind
-          the final products: layer organization, symbology choices, raster and vector preparation, and
-          web map design.
-        </p>
-      </div>
-
-      <div class="workflow-grid">
-        <figure>
-          <img src="tahoe-workflow.png" alt="Tahoe workflow screenshot" />
-          <figcaption>ArcGIS Pro workflow for the Tahoe project.</figcaption>
-        </figure>
-
-        <figure>
-          <img src="clarkia-workflow.png" alt="Clarkia workflow screenshot" />
-          <figcaption>ArcGIS Online workflow for the Clarkia project.</figcaption>
-        </figure>
-      </div>
-    </article>
-  </section>
-
-  <section id="research" class="section research-section">
-
-    <div class="section-heading">
-      <p class="eyebrow">Research Collaboration</p>
-      <h2>Graduate Thesis Mapping & Scientific Cartography</h2>
-    </div>
-
-    <div class="research-hero">
-
-      <div class="research-visual placeholder-image">
-        Graduate Research Cartography
-      </div>
-
-      <div class="research-copy">
-
-        <p class="tag">ArcGIS Pro • Terrain Analysis • Scientific Mapping</p>
-
-        <h3>Graduate Thesis GIS Mapping Project</h3>
-
-        <p>
-          Collaborated on a graduate thesis research project by preparing spatial data and designing
-          publication-quality maps for scientific presentation. The work required transforming raw
-          field and elevation data into clear cartographic products suitable for a thesis and manuscript.
-        </p>
-
-        <div class="research-columns">
-
-          <div>
-            <h4>My Role</h4>
-            <ul>
-              <li>Imported and organized field sample locations from CSV files.</li>
-              <li>Prepared USGS elevation data in ArcGIS Pro.</li>
-              <li>Created study area and terrain analysis maps.</li>
-              <li>Designed multiple publication-ready layout options.</li>
-              <li>Built inset maps for regional and local context.</li>
-              <li>Refined labels, halos, symbology, legends, scale bars, and map hierarchy.</li>
-              <li>Revised maps based on researcher feedback.</li>
-              <li>Prepared final figures for thesis and manuscript use.</li>
-            </ul>
-          </div>
-
-          <div>
-            <h4>Skills Demonstrated</h4>
-            <ul>
-              <li>ArcGIS Pro</li>
-              <li>Scientific Cartography</li>
-              <li>Terrain Visualization</li>
-              <li>DEM / Elevation Data</li>
-              <li>Spatial Data Preparation</li>
-              <li>Layout Design</li>
-              <li>Inset Mapping</li>
-              <li>Research Collaboration</li>
-            </ul>
-          </div>
-
-        </div>
-
-        <div class="research-note">
-          <strong>Why this project matters:</strong>
-          This work demonstrates my ability to support an external research project, respond to feedback,
-          and produce GIS figures intended for scientific communication rather than only classroom use.
-        </div>
-
-      </div>
-    </div>
-
-  </section>
-
-  <section id="skills" class="section skills">
-    <p class="eyebrow">Technical Toolkit</p>
-    <h2>GIS Skills</h2>
-
-    <div class="skill-grid">
-      <span>ArcGIS Pro</span>
-      <span>ArcGIS Online</span>
-      <span>Map Viewer</span>
-      <span>Experience Builder</span>
-      <span>R</span>
-      <span>Raster Data</span>
-      <span>Vector Data</span>
-      <span>Spatial Joins</span>
-      <span>Cartographic Design</span>
-      <span>Scientific Cartography</span>
-      <span>Environmental Mapping</span>
-      <span>Wildfire Mapping</span>
-      <span>Habitat Mapping</span>
-      <span>Land Cover Analysis</span>
-      <span>Interactive Web GIS</span>
-      <span>Terrain Interpretation</span>
-      <span>DEM Processing</span>
-      <span>Climate Data Visualization</span>
-    </div>
-  </section>
-
-  <section id="contact" class="section contact">
-    <p class="eyebrow">Contact</p>
-    <h2>Let’s Connect</h2>
-
-    <p>
-      Email:
-      <a href="mailto:baileyrockholt@gmail.com">
-        baileyrockholt@gmail.com
-      </a>
-    </p>
-
-    <p>
-      LinkedIn:
-      <a href="https://linkedin.com/in/baileyrockholt" target="_blank">
-        linkedin.com/in/baileyrockholt
-      </a>
-    </p>
-  </section>
-
+</ul>
+<h3>Education</h3>
+<ul class="record-list">
+<li>
+<strong>University of California, Riverside</strong>
+<span>Master of Business Administration · June 2025</span>
+</li>
+<li>
+<strong>California State University, Sacramento</strong>
+<span>B.S. in Nutrition and Food, Cum Laude · December 2022</span>
+</li>
+<li>
+<strong>Cuesta College</strong>
+<span>Geographic Information Systems Certificate · December 2026</span>
+</li>
+</ul>
+</div>
+</section>
+<section id="gis-volunteering" class="section field-experience" aria-labelledby="gis-volunteer-title">
+<p class="eyebrow">GIS volunteering</p>
+<h2 id="gis-volunteer-title">Maps that support<br>conservation in practice.</h2>
+<p class="field-intro">I volunteer GIS and cartography skills with conservation and trail organizations, connecting environmental data with the people who use it. These projects range from delivered maps to new collaborations taking shape.</p>
+<div class="field-grid">
+<article><p class="status">Cartography · Maps delivered</p><h3>Felidae Conservation Fund</h3><p>Wildlife monitoring map support</p><p>Delivered wildlife-monitoring maps and incorporated ecologist feedback on extent, county groupings, legends, and branding. The revised maps were acknowledged by the project partner.</p><p class="volunteer-note">Camera locations and map deliverables remain private at the organization’s request.</p></article>
+<article><p class="status">Conservation planning · Project setup</p><h3>Sutter Buttes Regional Land Trust</h3><p>Conservation planning GIS support</p><p>Supporting an update to the organization’s conservation planning map. Initial scope includes organizing conserved-land and wildlife-corridor layers, cleaning project data, and planning a geodatabase to support the map’s transition from ArcMap.</p></article>
+<article><p class="status">Trail GIS · Initial layer review</p><h3>Tahoe Rim Trail Association</h3><p>Trail data and elevation profiles</p><p>Beginning GIS support focused on improving the trail layer. The agreed starting scope is to divide the route into trail segments and develop elevation profiles for the association’s use.</p></article>
+<article><p class="status">Watershed GIS · Data review &amp; scoping</p><h3>South Yuba River Citizens League</h3><p>Seasonal water-temperature visualization</p><p>Reviewed sample water-quality records and monitoring-site coordinates to scope a monthly temperature map animation for the South Yuba River. Next steps are to assess sampling coverage, select a suitable time period, and show missing observations clearly.</p></article>
+<article><p class="status">GIS &amp; GPS · Onboarding</p><h3>Tahoe-Pyramid Trail</h3><p>Trail structure inventory</p><p>Collaborating on the setup of a trail structure inventory, with a planned field visit and discussion of GPS collection methods. The project explores how mapped trail assets could support maintenance tracking.</p></article>
+</div>
+</section>
+<section id="field-experience" class="section field-experience" aria-labelledby="field-title">
+<p class="eyebrow">Conservation &amp; field experience</p>
+<h2 id="field-title">Environmental work<br>beyond the map.</h2>
+<p class="field-intro">Field experience in fish conservation, wildlife surveys, fisheries outreach, and aquaponics informs how I work with environmental data.</p><details class="field-details"><summary>Explore conservation field experience</summary>
+<div class="field-grid">
+<article><p class="status">Research support · March 2026</p><h3>Santa Ana sucker conservation research</h3><p>University of California, Riverside</p><p>Assisted with fish capture and handling, spawning support, monitoring, and ecological data collection for conservation research.</p></article>
+<article><p class="status">Volunteer service · June 2025</p><h3>Fisheries Resource Volunteer Corps</h3><p>San Bernardino National Forest</p><p>Supported conservation cleanups, fisheries outreach, environmental education, and public-lands communication in partnership with U.S. Forest Service staff.</p></article>
+<article><p class="status">Wildlife monitoring · March 2026</p><h3>California bighorn sheep survey</h3><p>Angeles National Forest</p><p>Completed identification training and participated in field observations and population counts in rugged terrain, supporting wildlife monitoring and ecological recordkeeping.</p></article>
+<article><p class="status">Environmental systems experience</p><h3>Greenhouse &amp; aquaponics</h3><p>California State University, Sacramento</p><p>Supported a closed-loop aquaponics system connecting plant production, nutrient cycling, and water-quality monitoring.</p></article>
+</div>
+</details>
+</section>
+<section id="skills" class="section skills">
+<p class="eyebrow">Technical skills</p>
+<h2>Tools & methods</h2>
+<div class="skill-columns">
+<div>
+<h3>GIS & cartography</h3>
+<p>ArcGIS Pro · ArcGIS Online · Web GIS · Scientific cartography · Map layouts · Symbology and labeling</p>
+</div>
+<div>
+<h3>Data & analysis</h3>
+<p>R · Python · Basic SQL · Excel · Spatial data preparation · Raster and vector data · Attribute joins · Temporal and county-level summaries · Data visualization</p>
+</div>
+<div>
+<h3>Environmental applications</h3>
+<p>Wildfire mapping · Habitat and climate mapping · Land cover · Elevation data · Terrain interpretation · Research support</p>
+</div>
+</div>
+</section>
+<section id="resume" class="section resume">
+<div>
+<p class="eyebrow">Résumé</p>
+<h2>Professional background</h2>
+<p>Download my current two-page résumé covering GIS projects, conservation volunteering, research, and public service.</p>
+</div>
+<a class="button " href="assets/Bailey_Rockholt_Environmental_GIS_Resume.pdf" download>Download résumé PDF <span aria-hidden="true">↗</span>
+</a>
+</section>
+<section id="contact" class="section contact">
+<p class="eyebrow">Contact</p>
+<h2>Let’s connect.</h2>
+<p>For environmental GIS opportunities, research support, or questions about my work.</p>
+<a class="email" href="mailto:baileyrockholt@gmail.com">baileyrockholt@gmail.com</a>
+<div class="actions">
+<a class="button " href="https://www.linkedin.com/in/baileyrockholt/">LinkedIn <span aria-hidden="true">↗</span>
+</a>
+<a class="button " href="https://github.com/baileyrockholt">GitHub <span aria-hidden="true">↗</span>
+</a>
+</div>
+</section>
 </main>
-
 <footer>
-  <p>© 2026 Bailey Rockholt | Environmental GIS Portfolio</p>
+<a href="index.html">Bailey Rockholt</a>
+<p>Environmental GIS & Spatial Data Analysis</p>
+<p>© 2026 Bailey Rockholt · <a href="https://github.com/baileyrockholt/Bailey-Rockholt-GIS-Portfolio">Website source</a>
+</p>
 </footer>
-
 </body>
 </html>
